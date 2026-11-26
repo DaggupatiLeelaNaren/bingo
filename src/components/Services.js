@@ -1,6 +1,3 @@
-
-// src/components/Service.js
-
 // Generate a 5x5 board containing unique numbers from 1 to 25.
 export function getMat() {
   const numbers = Array.from({ length: 25 }, (_, i) => i + 1);
@@ -194,7 +191,7 @@ export function Table({
         {hidden ? (
           <div className="hidden-board">
             <span className="hidden-icon">🔒</span>
-            <h3>AI Board Hidden</h3>
+            <h3>Computer Board Hidden</h3>
             <p>Complete the game to reveal the opponent's board.</p>
           </div>
         ) : (
